@@ -1,3 +1,8 @@
+* {
+    box-sizing: border-box;
+
+}
+
 header {
     display: flex;
     flex-direction: row;
@@ -6,19 +11,41 @@ header {
     width: 100%;
     height: 100px;
     padding-inline: 25px;
+    background-color: #004B87;
+    color: #F0F8FF;
 }
 
 header nav ul{
     display: flex;
-    justify-content: space-around;
+    justify-content: flex-end;
     list-style: none;
 }
 
 header nav ul li {
-    margin-inline: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    text-align: center;
+    height: 100px;
 }
+
+header nav ul li:hover {
+    color: #004B87;  
+    background-color: #F0F8FF;
+    cursor: pointer;
+}
+
+
 
 a {
     text-decoration: none;
-
+    color: #F0F8FF;
+    font-size: 1.1rem;
 }
+
+header nav ul li:hover a{
+    color: #004B87;  
+    background-color: #F0F8FF;
+}
+
